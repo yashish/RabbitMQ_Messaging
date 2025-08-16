@@ -1,0 +1,40 @@
+# .gitignore for .NET and RabbitMQ projects
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+# NuGet restore
+.nuget/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# RabbitMQ specific
+*.pid
+*.log
+
+# Others
+*.vspscc
+*.vssscc
+_ReSharper*/
+.idea/
+*.sln.ide
+
+# Ignore project lock and cache files
+project.lock.json
+project.nuget.cache
