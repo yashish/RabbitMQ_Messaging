@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = RabbitMQ_Publisher1
-build_property.ProjectDir = C:\Users\ayengkhom\source\repos\RabbitMQ_Messaging\
+build_property.ProjectDir = C:\Users\rangi\source\repos\RabbitMQ_Messaging\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 

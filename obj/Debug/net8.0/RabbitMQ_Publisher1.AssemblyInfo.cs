@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RabbitMQ_Publisher1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f14dd906b71be7adfbd7c439c7a83d9529b50eec")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74d41cc9732f435d02af3efb9895165bb8f9ed92")]
 [assembly: System.Reflection.AssemblyProductAttribute("RabbitMQ_Publisher1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RabbitMQ_Publisher1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
